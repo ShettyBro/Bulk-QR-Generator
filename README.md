@@ -1,8 +1,12 @@
 # Bulk QR Code Generator (Node.js)
 
-A high-performance **Node.js utility** for generating **thousands of unique QR codes in bulk**, optimized for **registrations**, **asset tracking**, **access control**, and **verification workflows**.
+A **Node.js CLI utility** for generating **thousands of unique QR codes in bulk**, optimized for **registrations**, **asset tracking**, **access control**, and **verification workflows** (used to generate 2,764 unique QR passes for Acharya VTU Habba 2026).
 
-This project focuses on **reliability, scalability, and print-ready output**, while remaining simple to configure and reuse across different systems.
+---
+
+## Demo
+
+![Bulk QR Code Generator Demo](docs/demo.gif)
 
 ---
 
@@ -220,4 +224,8 @@ Pull requests and improvements are welcome.
 Please ensure changes are tested and documented.
 
 ---
+
+## License
+
+Licensed under the [MIT License](./LICENSE).
 
